@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Attendance_System</string>
+    <string name="todo">TODO</string>
+    <string name="add_student">ADD STUDENT</string>
+    <string name="change_date">CHANGE DATE</string>
+    <string name="search_by_student_name">Search by student name</string>
+    <string name="admin_panel">Admin Panel</string>
+</resources>

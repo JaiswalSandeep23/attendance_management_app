@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Attendance_System" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+
+        <item name="colorPrimary">@color/design_default_color_primary</item>
+        <item name="colorPrimaryDark">@color/design_default_color_primary_dark</item>
+        <item name="colorAccent">@color/design_default_color_secondary</item>
+    </style>
+
+    <style name="Theme.Attendance_System" parent="Base.Theme.Attendance_System" />
+<!--    <color name="table_text">#1F2937</color> &lt;!&ndash; Dark gray &ndash;&gt;-->
+
+</resources>

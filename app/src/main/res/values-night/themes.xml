@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Attendance_System" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+
+
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+<!--    <color name="table_text">#FFFFFF</color> &lt;!&ndash; White for dark mode &ndash;&gt;-->
+</resources>

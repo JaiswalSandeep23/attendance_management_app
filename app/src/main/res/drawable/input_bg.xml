@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#FFFFFF">
+    <item>
+        <shape
+            android:layout_width="wrap_content"
+            android:shape="rectangle">
+            <gradient
+                android:angle="70"
+                android:startColor="#D3D2D3"
+                android:endColor="#F3F6F6"/>
+
+
+
+            <!--            1-->
+            <!--            <gradient xmlns:android="http://schemas.android.com/apk/res/android"-->
+            <!--                android:startColor="#FFFDE7"-->
+            <!--                android:endColor="#E3F2FD"-->
+            <!--                android:angle="135"/>-->
+
+            <!--            2-->
+            <!--            <gradient xmlns:android="http://schemas.android.com/apk/res/android"-->
+            <!--                android:startColor="#E0F7FA"-->
+            <!--                android:endColor="#FFFFFF"-->
+            <!--                android:angle="270" />-->
+
+            <!--            <gradient xmlns:android="http://schemas.android.com/apk/res/android"-->
+            <!--                android:startColor="#E3F2FD"-->
+            <!--                android:endColor="#F5F5F5"-->
+            <!--                android:angle="90"/>-->
+
+
+
+            <!--            <corners android:radius="12dp" />-->
+        </shape>
+
+    </item>
+</ripple>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="present">#00FF00</color>
+    <color name="absent">#33FF0000</color>
+    <color name="normal">#FFFFFF</color>
+    <color name="red">#FF0000</color>
+    <color name="colorPrimary">#6200EE</color> <!-- Purple color for the primary elements -->
+    <color name="colorPrimaryDark">#3700B3</color> <!-- Darker shade of purple -->
+    <color name="colorAccent">#03DAC5</color> <!-- Teal accent color -->
+<!--    <color name="colorBackground">#FFFFFF</color> &lt;!&ndash; White background &ndash;&gt;-->
+
+<!--    <color name="primary_indigo">#6469F6</color>-->
+    <color name="background_soft">#EEF1FA</color>
+    <color name="search_bg">#E0E7FF</color>
+    <color name="button_bg">#4F46E5</color>
+    <color name="table_row_light">#F3F4F6</color>
+    <color name="text_dark">#1F2937</color>
+<!--    <color name="table_text">#1F2937</color> &lt;!&ndash; Dark gray &ndash;&gt;-->
+
+</resources>
